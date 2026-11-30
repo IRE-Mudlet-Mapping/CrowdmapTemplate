@@ -40,3 +40,5 @@ auto-merge and squash merging, and allow GitHub Actions to create and approve
 pull requests. Dependabot tracks changes to the GitHub Actions references.
 
 For map contributions, see [Contributing map updates](CONTRIBUTING.md).
+
+Verification fixture for the mapless workflow path.
