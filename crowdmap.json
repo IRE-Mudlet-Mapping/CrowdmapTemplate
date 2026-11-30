@@ -1,0 +1,9 @@
+{
+  "game": {
+    "id": "your-game",
+    "title": "Your Game Map"
+  },
+  "map": {
+    "source": "Map/map"
+  }
+}

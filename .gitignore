@@ -1,9 +1,13 @@
 node_modules
-mongodb-realm
-website/Map
+website/
+.crowdmap-platform/
+.crowdmap-danger/
 Map/*
 !Map/changelog.txt
-!Map/current.js
 !Map/map
 !Map/version.txt
 .env
+
+# Claude Code personal files (may hold secrets)
+**/.claude/settings.local.json
+CLAUDE.local.md
