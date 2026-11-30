@@ -1,2 +1,3 @@
 changelog = {
+	[[Verification fixture: add the first binary map.]],
 }
